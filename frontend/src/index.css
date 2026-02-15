@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-space-900: #0a0e17;
+  --color-space-800: #111827;
+  --color-space-700: #1a2234;
+  --color-space-600: #243049;
+  --color-space-500: #334766;
+  --color-imperial: #3b82f6;
+  --color-rebel: #f59e0b;
+  --color-hq: #22c55e;
+  --color-lq: #6b7280;
+  --color-mixed: #eab308;
+}
+
+body {
+  @apply bg-space-900 text-gray-100 min-h-screen;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  margin: 0;
+}
+
+a {
+  @apply text-imperial hover:text-blue-400 transition-colors;
+}

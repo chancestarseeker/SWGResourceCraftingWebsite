@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/raw/
+frontend/node_modules/
+frontend/dist/
+*.gz
+.DS_Store
+nul
+frontend/README.md
+frontend/public/vite.svg
